@@ -1,5 +1,7 @@
 # Golden's Systems Lab
 
+## ALL THE CURRENT REPOSITORIES ARE PRIVATE 
+
 **Golden's Systems Lab (GSL)** is an independent software engineering organization focused on building software systems, reusable frameworks, development tools, and custom solutions.
 
 GSL brings together a diverse range of projects, from game technology and foundational frameworks to internal tooling, experimental software, and solutions developed for clients. Each project is built around a practical purpose, with an emphasis on modularity, configurability, reusability, and maintainable engineering.
